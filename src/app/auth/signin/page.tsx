@@ -62,7 +62,7 @@ export default function SignInPage() {
       console.log("ForgotPassword: Sending reset email to:", email);
       
       const { error } = await supabase.auth.resetPasswordForEmail(email, {
-        redirectTo: redirectUrl,
+        
       });
 
       if (error) {
