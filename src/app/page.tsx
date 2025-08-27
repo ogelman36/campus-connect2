@@ -1,103 +1,206 @@
-import Image from "next/image";
+"use client";
 
-export default function Home() {
+import { Header } from "@/components/layout/Header";
+import { ProviderCard } from "@/components/cards/ProviderCard";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { ProtectedRoute } from "@/components/auth/ProtectedRoute";
+import {
+  GraduationCap,
+  Scissors,
+  Truck,
+  Sparkles,
+  BookOpen,
+  Code,
+  PenTool,
+  FlaskConical,
+  Star,
+  Clock,
+  MapPin,
+  Search,
+} from "lucide-react";
+import Link from "next/link";
+import { getFeaturedProviders } from "@/lib/data";
+
+const popularServices = [
+  {
+    id: "mathematics",
+    name: "Tutoring",
+    icon: GraduationCap,
+    gradient: "gradient-tutoring",
+  },
+  {
+    id: "computer science",
+    name: "Programming",
+    icon: Code,
+    gradient: "gradient-haircuts",
+  },
+  {
+    id: "writing",
+    name: "Writing",
+    icon: PenTool,
+    gradient: "gradient-moving",
+  },
+  {
+    id: "science",
+    name: "Science",
+    icon: FlaskConical,
+    gradient: "gradient-cleaning",
+  },
+];
+
+export default function HomePage() {
+  const featuredProviders = getFeaturedProviders();
+
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <ProtectedRoute>
+      <div className="min-h-screen bg-[#0f0f0f]">
+        {/* Demo Header */}
+        <header className="demo-header">
+          {/* Greeting */}
+          <div>
+            <h1 className="demo-greeting">Hi there! 👋</h1>
+            <p className="demo-subtitle">
+              What campus service do you need today?
+            </p>
+          </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+          {/* Search Bar */}
+          <form
+            className="demo-search-container"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const formData = new FormData(e.currentTarget);
+              const query = formData.get("search") as string;
+              if (query.trim()) {
+                window.location.href = `/search?q=${encodeURIComponent(
+                  query.trim()
+                )}`;
+              }
+            }}
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
+            <Search className="demo-search-icon" />
+            <input
+              type="text"
+              name="search"
+              placeholder="What service do you need?"
+              className="demo-search-bar"
             />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+          </form>
+
+          {/* Location */}
+          <div className="demo-location">
+            <div className="demo-location-left">
+              <MapPin className="w-4 h-4" />
+              <span>Campus Location</span>
+            </div>
+            <button className="demo-location-change">Change</button>
+          </div>
+        </header>
+
+        <main className="demo-main-content px-4">
+          {/* Popular Services Section */}
+          <section>
+            <h2 className="demo-section-header">Popular Services</h2>
+            <div className="demo-services-grid">
+              {popularServices.map((service) => {
+                const Icon = service.icon;
+                return (
+                  <Link
+                    key={service.id}
+                    href={`/search?category=${service.id}`}
+                  >
+                    <div className={`demo-service-card ${service.gradient}`}>
+                      <Icon className="demo-service-icon" />
+                      <span className="demo-service-name">{service.name}</span>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+
+          {/* Recommended for You Section */}
+          <section>
+            <h2 className="demo-section-header">Recommended for You</h2>
+            <div>
+              {featuredProviders.slice(0, 3).map((provider) => (
+                <Link key={provider.id} href={`/provider/${provider.id}`}>
+                  <div className="demo-provider-card">
+                    <div className="demo-provider-content">
+                      {/* Avatar with status */}
+                      <div className="demo-provider-avatar">
+                        {provider.name
+                          .split(" ")
+                          .map((n) => n[0])
+                          .join("")}
+                        <div className="demo-status-online"></div>
+                      </div>
+
+                      {/* Provider info */}
+                      <div className="demo-provider-info">
+                        <h3 className="demo-provider-service">
+                          {provider.services[0]?.name || "Math Tutoring"}
+                        </h3>
+                        <p className="demo-provider-name">{provider.name}</p>
+                        <div className="demo-provider-rating">
+                          <Star className="demo-rating-star" />
+                          <span className="demo-rating-text">
+                            {provider.rating}
+                          </span>
+                        </div>
+                      </div>
+
+                      {/* Price and availability */}
+                      <div className="demo-provider-right">
+                        <div className="demo-price-badge">
+                          ${provider.hourlyRate}/hr
+                        </div>
+                        <div className="demo-availability">
+                          <Clock className="demo-clock-icon" />
+                          <span>Available now</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          {/* Additional Services Grid */}
+          <section>
+            <h2 className="demo-section-header">More Services</h2>
+            <div className="demo-services-grid">
+              <Link href="/search?category=writing">
+                <div className="demo-service-card gradient-writing">
+                  <PenTool className="demo-service-icon" />
+                  <span className="demo-service-name">Writing</span>
+                </div>
+              </Link>
+              <Link href="/search?category=science">
+                <div className="demo-service-card gradient-science">
+                  <FlaskConical className="demo-service-icon" />
+                  <span className="demo-service-name">Science</span>
+                </div>
+              </Link>
+              <Link href="/search?category=languages">
+                <div className="demo-service-card gradient-languages">
+                  <BookOpen className="demo-service-icon" />
+                  <span className="demo-service-name">Languages</span>
+                </div>
+              </Link>
+              <Link href="/search?category=programming">
+                <div className="demo-service-card gradient-business">
+                  <Code className="demo-service-icon" />
+                  <span className="demo-service-name">Programming</span>
+                </div>
+              </Link>
+            </div>
+          </section>
+        </main>
+      </div>
+    </ProtectedRoute>
   );
 }

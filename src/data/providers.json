@@ -1,0 +1,436 @@
+{
+  "providers": [
+    {
+      "id": "provider-1",
+      "name": "Dr. Emily Watson",
+      "email": "emily.watson@university.edu",
+      "avatar": "/avatars/emily.jpg",
+      "university": "University of California, Berkeley",
+      "major": "Mathematics",
+      "year": 5,
+      "rating": 4.9,
+      "reviewCount": 47,
+      "isProvider": true,
+      "createdAt": "2023-09-01T08:00:00Z",
+      "services": [
+        {
+          "id": "service-1",
+          "name": "Calculus I & II Tutoring",
+          "category": "Mathematics",
+          "description": "Expert tutoring in Calculus I and II. I've helped over 100 students improve their grades from C's to A's.",
+          "price": 45,
+          "duration": 60,
+          "tags": ["calculus", "math", "tutoring", "beginner-friendly"]
+        },
+        {
+          "id": "service-2",
+          "name": "Linear Algebra Help",
+          "category": "Mathematics",
+          "description": "Comprehensive linear algebra tutoring including vectors, matrices, and transformations.",
+          "price": 50,
+          "duration": 60,
+          "tags": ["linear-algebra", "mathematics", "advanced"]
+        }
+      ],
+      "availability": [
+        {
+          "day": "Monday",
+          "startTime": "09:00",
+          "endTime": "17:00",
+          "available": true
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "09:00",
+          "endTime": "17:00",
+          "available": true
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "09:00",
+          "endTime": "17:00",
+          "available": true
+        },
+        {
+          "day": "Thursday",
+          "startTime": "09:00",
+          "endTime": "17:00",
+          "available": true
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:00",
+          "endTime": "15:00",
+          "available": true
+        }
+      ],
+      "location": "UC Berkeley Campus",
+      "hourlyRate": 45,
+      "description": "PhD candidate in Mathematics with 5+ years of tutoring experience. Specialized in calculus, linear algebra, and statistics. I make complex concepts easy to understand!",
+      "tags": ["mathematics", "calculus", "tutoring", "phd-student"],
+      "featured": true,
+      "verified": true
+    },
+    {
+      "id": "provider-2",
+      "name": "James Kim",
+      "email": "james.kim@university.edu",
+      "avatar": "/avatars/james.jpg",
+      "university": "Stanford University",
+      "major": "Computer Science",
+      "year": 4,
+      "rating": 4.8,
+      "reviewCount": 32,
+      "isProvider": true,
+      "createdAt": "2023-10-15T12:00:00Z",
+      "services": [
+        {
+          "id": "service-3",
+          "name": "Python Programming",
+          "category": "Computer Science",
+          "description": "Learn Python from basics to advanced concepts. Perfect for beginners and intermediate programmers.",
+          "price": 40,
+          "duration": 60,
+          "tags": ["python", "programming", "beginner", "coding"]
+        },
+        {
+          "id": "service-4",
+          "name": "Data Structures & Algorithms",
+          "category": "Computer Science",
+          "description": "Master DSA concepts with hands-on coding practice and interview preparation.",
+          "price": 55,
+          "duration": 90,
+          "tags": ["algorithms", "data-structures", "interview-prep", "advanced"]
+        }
+      ],
+      "availability": [
+        {
+          "day": "Monday",
+          "startTime": "18:00",
+          "endTime": "22:00",
+          "available": true
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "18:00",
+          "endTime": "22:00",
+          "available": true
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "18:00",
+          "endTime": "22:00",
+          "available": true
+        },
+        {
+          "day": "Saturday",
+          "startTime": "10:00",
+          "endTime": "18:00",
+          "available": true
+        },
+        {
+          "day": "Sunday",
+          "startTime": "10:00",
+          "endTime": "18:00",
+          "available": true
+        }
+      ],
+      "location": "Stanford Campus / Online",
+      "hourlyRate": 40,
+      "description": "Senior CS student with internship experience at Google and Microsoft. Passionate about teaching programming and helping students succeed in tech interviews.",
+      "tags": ["computer-science", "programming", "python", "algorithms"],
+      "featured": true,
+      "verified": true
+    },
+    {
+      "id": "provider-3",
+      "name": "Maria Garcia",
+      "email": "maria.garcia@university.edu",
+      "avatar": "/avatars/maria.jpg",
+      "university": "UCLA",
+      "major": "English Literature",
+      "year": 3,
+      "rating": 4.7,
+      "reviewCount": 28,
+      "isProvider": true,
+      "createdAt": "2024-01-05T16:30:00Z",
+      "services": [
+        {
+          "id": "service-5",
+          "name": "Essay Writing & Editing",
+          "category": "Writing",
+          "description": "Professional essay writing help and editing services. I'll help you improve your writing skills and grades.",
+          "price": 35,
+          "duration": 45,
+          "tags": ["writing", "essays", "editing", "english"]
+        },
+        {
+          "id": "service-6",
+          "name": "Creative Writing Workshop",
+          "category": "Writing",
+          "description": "Develop your creative writing skills through personalized workshops and feedback.",
+          "price": 30,
+          "duration": 60,
+          "tags": ["creative-writing", "workshop", "feedback", "literature"]
+        }
+      ],
+      "availability": [
+        {
+          "day": "Monday",
+          "startTime": "14:00",
+          "endTime": "20:00",
+          "available": true
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "14:00",
+          "endTime": "20:00",
+          "available": true
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "14:00",
+          "endTime": "20:00",
+          "available": true
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:00",
+          "endTime": "20:00",
+          "available": true
+        },
+        {
+          "day": "Friday",
+          "startTime": "14:00",
+          "endTime": "18:00",
+          "available": true
+        }
+      ],
+      "location": "UCLA Campus",
+      "hourlyRate": 35,
+      "description": "English Literature major with a passion for writing and teaching. I've helped students improve their writing skills and achieve better grades.",
+      "tags": ["writing", "english", "essays", "creative-writing"],
+      "featured": false,
+      "verified": true
+    },
+    {
+      "id": "provider-4",
+      "name": "David Thompson",
+      "email": "david.thompson@university.edu",
+      "avatar": "/avatars/david.jpg",
+      "university": "UC Berkeley",
+      "major": "Physics",
+      "year": 4,
+      "rating": 4.6,
+      "reviewCount": 19,
+      "isProvider": true,
+      "createdAt": "2024-02-10T11:45:00Z",
+      "services": [
+        {
+          "id": "service-7",
+          "name": "Physics Lab Help",
+          "category": "Science",
+          "description": "Get help with physics lab reports, calculations, and understanding experimental procedures.",
+          "price": 40,
+          "duration": 60,
+          "tags": ["physics", "lab", "experiments", "calculations"]
+        },
+        {
+          "id": "service-8",
+          "name": "Mechanics & Thermodynamics",
+          "category": "Science",
+          "description": "Comprehensive tutoring in classical mechanics and thermodynamics concepts.",
+          "price": 45,
+          "duration": 60,
+          "tags": ["mechanics", "thermodynamics", "physics", "advanced"]
+        }
+      ],
+      "availability": [
+        {
+          "day": "Monday",
+          "startTime": "16:00",
+          "endTime": "21:00",
+          "available": true
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "16:00",
+          "endTime": "21:00",
+          "available": true
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "16:00",
+          "endTime": "21:00",
+          "available": true
+        },
+        {
+          "day": "Thursday",
+          "startTime": "16:00",
+          "endTime": "21:00",
+          "available": true
+        },
+        {
+          "day": "Saturday",
+          "startTime": "10:00",
+          "endTime": "16:00",
+          "available": true
+        }
+      ],
+      "location": "UC Berkeley Campus",
+      "hourlyRate": 40,
+      "description": "Physics major with strong background in experimental physics. I love helping students understand complex physics concepts through practical examples.",
+      "tags": ["physics", "lab", "mechanics", "thermodynamics"],
+      "featured": false,
+      "verified": true
+    },
+    {
+      "id": "provider-5",
+      "name": "Maria Rodriguez",
+      "email": "maria.rodriguez@university.edu",
+      "avatar": "/avatars/maria.jpg",
+      "university": "Stanford University",
+      "major": "Spanish Literature",
+      "year": 3,
+      "rating": 4.7,
+      "reviewCount": 28,
+      "isProvider": true,
+      "createdAt": "2024-01-20T09:30:00Z",
+      "services": [
+        {
+          "id": "service-9",
+          "name": "Spanish Conversation",
+          "category": "Languages",
+          "description": "Improve your Spanish speaking skills through conversational practice and cultural immersion.",
+          "price": 35,
+          "duration": 60,
+          "tags": ["spanish", "conversation", "speaking", "cultural"]
+        },
+        {
+          "id": "service-10",
+          "name": "Spanish Grammar & Writing",
+          "category": "Languages",
+          "description": "Master Spanish grammar, writing, and academic Spanish for coursework.",
+          "price": 40,
+          "duration": 60,
+          "tags": ["spanish", "grammar", "writing", "academic"]
+        }
+      ],
+      "availability": [
+        {
+          "day": "Monday",
+          "startTime": "10:00",
+          "endTime": "18:00",
+          "available": true
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:00",
+          "endTime": "18:00",
+          "available": true
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:00",
+          "endTime": "18:00",
+          "available": true
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:00",
+          "endTime": "18:00",
+          "available": true
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:00",
+          "endTime": "16:00",
+          "available": true
+        }
+      ],
+      "location": "Stanford Campus",
+      "hourlyRate": 35,
+      "description": "Native Spanish speaker and Spanish Literature major. I help students develop fluency in Spanish through conversation and cultural learning.",
+      "tags": ["spanish", "languages", "conversation", "cultural"],
+      "featured": false,
+      "verified": true
+    },
+    {
+      "id": "provider-6",
+      "name": "Alex Chen",
+      "email": "alex.chen@university.edu",
+      "avatar": "/avatars/alex.jpg",
+      "university": "UC Berkeley",
+      "major": "Computer Science",
+      "year": 4,
+      "rating": 4.9,
+      "reviewCount": 41,
+      "isProvider": true,
+      "createdAt": "2023-11-05T14:20:00Z",
+      "services": [
+        {
+          "id": "service-11",
+          "name": "Web Development",
+          "category": "Programming",
+          "description": "Learn HTML, CSS, JavaScript, and modern web development frameworks.",
+          "price": 50,
+          "duration": 60,
+          "tags": ["web-development", "html", "css", "javascript", "react"]
+        },
+        {
+          "id": "service-12",
+          "name": "Java Programming",
+          "category": "Programming",
+          "description": "Master Java programming from basics to advanced concepts and object-oriented design.",
+          "price": 45,
+          "duration": 60,
+          "tags": ["java", "programming", "oop", "data-structures"]
+        }
+      ],
+      "availability": [
+        {
+          "day": "Monday",
+          "startTime": "18:00",
+          "endTime": "22:00",
+          "available": true
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "18:00",
+          "endTime": "22:00",
+          "available": true
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "18:00",
+          "endTime": "22:00",
+          "available": true
+        },
+        {
+          "day": "Thursday",
+          "startTime": "18:00",
+          "endTime": "22:00",
+          "available": true
+        },
+        {
+          "day": "Saturday",
+          "startTime": "12:00",
+          "endTime": "18:00",
+          "available": true
+        },
+        {
+          "day": "Sunday",
+          "startTime": "12:00",
+          "endTime": "18:00",
+          "available": true
+        }
+      ],
+      "location": "UC Berkeley Campus",
+      "hourlyRate": 45,
+      "description": "Senior Computer Science student with expertise in web development and Java programming. I help students build real-world projects and understand programming concepts.",
+      "tags": ["programming", "web-development", "java", "javascript"],
+      "featured": true,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Alex Johnson",
+      "email": "alex.johnson@university.edu",
+      "avatar": "/avatars/alex.jpg",
+      "university": "University of California, Berkeley",
+      "major": "Computer Science",
+      "year": 3,
+      "rating": 4.8,
+      "reviewCount": 12,
+      "isProvider": false,
+      "createdAt": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "user-2",
+      "name": "Sarah Chen",
+      "email": "sarah.chen@university.edu",
+      "avatar": "/avatars/sarah.jpg",
+      "university": "Stanford University",
+      "major": "Mathematics",
+      "year": 2,
+      "rating": 4.9,
+      "reviewCount": 8,
+      "isProvider": false,
+      "createdAt": "2024-02-01T14:20:00Z"
+    },
+    {
+      "id": "user-3",
+      "name": "Marcus Rodriguez",
+      "email": "marcus.rodriguez@university.edu",
+      "avatar": "/avatars/marcus.jpg",
+      "university": "UCLA",
+      "major": "Physics",
+      "year": 4,
+      "rating": 4.7,
+      "reviewCount": 15,
+      "isProvider": false,
+      "createdAt": "2023-12-10T09:15:00Z"
+    }
+  ]
+}

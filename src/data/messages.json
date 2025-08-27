@@ -1,0 +1,52 @@
+{
+  "messages": [
+    {
+      "id": "msg-1",
+      "senderId": "user-1",
+      "receiverId": "provider-1",
+      "content": "Hi Emily! I'm struggling with calculus and would love to book a tutoring session. Are you available this week?",
+      "timestamp": "2024-03-15T10:30:00Z",
+      "read": true
+    },
+    {
+      "id": "msg-2",
+      "senderId": "provider-1",
+      "receiverId": "user-1",
+      "content": "Hi Alex! I'd be happy to help you with calculus. I have availability on Tuesday and Thursday this week. What time works best for you?",
+      "timestamp": "2024-03-15T10:35:00Z",
+      "read": true
+    },
+    {
+      "id": "msg-3",
+      "senderId": "user-1",
+      "receiverId": "provider-1",
+      "content": "Tuesday at 2 PM would be perfect! Should I book through the app?",
+      "timestamp": "2024-03-15T10:40:00Z",
+      "read": true
+    },
+    {
+      "id": "msg-4",
+      "senderId": "provider-1",
+      "receiverId": "user-1",
+      "content": "Yes, please book through the app and I'll confirm right away. Looking forward to our session!",
+      "timestamp": "2024-03-15T10:42:00Z",
+      "read": false
+    },
+    {
+      "id": "msg-5",
+      "senderId": "user-2",
+      "receiverId": "provider-2",
+      "content": "Hi James! I'm interested in learning Python. Do you offer online sessions?",
+      "timestamp": "2024-03-14T15:20:00Z",
+      "read": true
+    },
+    {
+      "id": "msg-6",
+      "senderId": "provider-2",
+      "receiverId": "user-2",
+      "content": "Hi Sarah! Yes, I offer both in-person and online sessions. Online works great for programming tutorials. When would you like to start?",
+      "timestamp": "2024-03-14T15:25:00Z",
+      "read": true
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "reviews": [
+    {
+      "id": "review-1",
+      "providerId": "provider-1",
+      "userId": "user-1",
+      "rating": 5,
+      "comment": "Emily is an amazing tutor! She made calculus so much easier to understand. My grade improved from a C to an A- in just a few weeks.",
+      "createdAt": "2024-03-15T14:30:00Z",
+      "serviceId": "service-1"
+    },
+    {
+      "id": "review-2",
+      "providerId": "provider-1",
+      "userId": "user-2",
+      "rating": 5,
+      "comment": "Best math tutor I've ever had. Emily explains complex concepts in a way that's easy to follow. Highly recommend!",
+      "createdAt": "2024-03-10T16:45:00Z",
+      "serviceId": "service-1"
+    },
+    {
+      "id": "review-3",
+      "providerId": "provider-2",
+      "userId": "user-3",
+      "rating": 4,
+      "comment": "James is very knowledgeable about Python. He helped me understand the basics and now I'm confident in my programming skills.",
+      "createdAt": "2024-03-12T10:20:00Z",
+      "serviceId": "service-3"
+    },
+    {
+      "id": "review-4",
+      "providerId": "provider-2",
+      "userId": "user-1",
+      "rating": 5,
+      "comment": "Excellent DSA tutor! James helped me prepare for technical interviews and I got offers from multiple companies.",
+      "createdAt": "2024-03-08T13:15:00Z",
+      "serviceId": "service-4"
+    },
+    {
+      "id": "review-5",
+      "providerId": "provider-3",
+      "userId": "user-2",
+      "rating": 4,
+      "comment": "Maria helped me improve my essay writing significantly. Her feedback was detailed and constructive.",
+      "createdAt": "2024-03-14T09:30:00Z",
+      "serviceId": "service-5"
+    },
+    {
+      "id": "review-6",
+      "providerId": "provider-3",
+      "userId": "user-3",
+      "rating": 5,
+      "comment": "Great creative writing workshop! Maria is very encouraging and helped me develop my writing style.",
+      "createdAt": "2024-03-11T15:45:00Z",
+      "serviceId": "service-6"
+    },
+    {
+      "id": "review-7",
+      "providerId": "provider-4",
+      "userId": "user-1",
+      "rating": 4,
+      "comment": "David is very patient and explains physics concepts clearly. My lab reports have improved a lot.",
+      "createdAt": "2024-03-13T11:20:00Z",
+      "serviceId": "service-7"
+    },
+    {
+      "id": "review-8",
+      "providerId": "provider-4",
+      "userId": "user-2",
+      "rating": 4,
+      "comment": "Good physics tutor. David helped me understand mechanics concepts that I was struggling with.",
+      "createdAt": "2024-03-09T14:10:00Z",
+      "serviceId": "service-8"
+    },
+    {
+      "id": "review-9",
+      "providerId": "provider-5",
+      "userId": "user-1",
+      "rating": 5,
+      "comment": "Maria is an excellent Spanish tutor! Her conversational approach made learning Spanish fun and effective.",
+      "createdAt": "2024-03-16T12:30:00Z",
+      "serviceId": "service-9"
+    },
+    {
+      "id": "review-10",
+      "providerId": "provider-5",
+      "userId": "user-3",
+      "rating": 4,
+      "comment": "Great Spanish grammar lessons. Maria explains complex grammar rules in a simple way.",
+      "createdAt": "2024-03-14T16:20:00Z",
+      "serviceId": "service-10"
+    },
+    {
+      "id": "review-11",
+      "providerId": "provider-6",
+      "userId": "user-2",
+      "rating": 5,
+      "comment": "Alex is an amazing programming tutor! He helped me build my first website and now I'm confident in web development.",
+      "createdAt": "2024-03-15T18:45:00Z",
+      "serviceId": "service-11"
+    },
+    {
+      "id": "review-12",
+      "providerId": "provider-6",
+      "userId": "user-1",
+      "rating": 5,
+      "comment": "Best Java tutor ever! Alex explains object-oriented programming concepts so clearly. Highly recommend!",
+      "createdAt": "2024-03-12T20:15:00Z",
+      "serviceId": "service-12"
+    }
+  ]
+}

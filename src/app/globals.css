@@ -1,26 +1,611 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 84% 4.9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 84% 4.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 84% 4.9%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 94.1%;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Force dark theme - override any light theme */
+html, body {
+  background-color: #0f0f0f !important;
+  color: #ffffff !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Ensure all text is white by default */
+* {
+  color: inherit;
+}
+
+/* Header styling to match demo */
+.demo-header {
+  padding: 24px 16px 16px 16px;
+  background: transparent;
+}
+
+.demo-greeting {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff !important;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+.demo-subtitle {
+  font-size: 14px;
+  color: #9ca3af !important;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+/* Search bar styling to match demo exactly */
+.demo-search-container {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.demo-search-bar {
+  width: 100%;
+  background-color: #1f2937 !important;
+  border: 1px solid #374151 !important;
+  border-radius: 12px;
+  padding: 12px 16px 12px 44px;
+  color: #ffffff !important;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.demo-search-bar::placeholder {
+  color: #9ca3af !important;
+}
+
+.demo-search-bar:focus {
+  border-color: #8b5cf6 !important;
+}
+
+.demo-search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af !important;
+  width: 20px;
+  height: 20px;
+}
+
+/* Location styling */
+.demo-location {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.demo-location-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9ca3af !important;
+  font-size: 14px;
+}
+
+.demo-location-change {
+  color: #8b5cf6 !important;
+  font-size: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+}
+
+/* Service cards styling to match demo exactly */
+.demo-services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 32px;
+  padding: 0 12px;
+  max-width: 530px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.demo-service-card {
+  aspect-ratio: 1;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  min-height: 250px;
+  max-height: 250px;
+}
+
+.demo-service-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.demo-service-icon {
+  width: 28px;
+  height: 28px;
+  margin-bottom: 10px;
+  color: #ffffff !important;
+}
+
+.demo-service-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff !important;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Gradient backgrounds matching demo exactly */
+.gradient-tutoring {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+.gradient-haircuts {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%) !important;
+}
+
+.gradient-moving {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%) !important;
+}
+
+.gradient-cleaning {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%) !important;
+}
+
+.gradient-writing {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%) !important;
+}
+
+.gradient-science {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%) !important;
+}
+
+.gradient-languages {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%) !important;
+}
+
+.gradient-business {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%) !important;
+}
+
+/* Section headers */
+.demo-section-header {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff !important;
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+/* Provider cards styling to match demo exactly */
+.demo-provider-card {
+  background-color: #1f2937 !important;
+  border: 1px solid #374151 !important;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  transition: border-color 0.2s ease;
+}
+
+.demo-provider-card:hover {
+  border-color: #4b5563 !important;
+}
+
+.demo-provider-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.demo-provider-avatar {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #4b5563 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.demo-status-online {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 12px;
+  height: 12px;
+  background-color: #10b981 !important;
+  border-radius: 50%;
+  border: 2px solid #1f2937 !important;
+}
+
+.demo-status-offline {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 12px;
+  height: 12px;
+  background-color: #f59e0b !important;
+  border-radius: 50%;
+  border: 2px solid #1f2937 !important;
+}
+
+.demo-provider-info {
+  flex: 1;
+}
+
+.demo-provider-service {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff !important;
+  margin-bottom: 4px;
+  margin-top: 0;
+}
+
+.demo-provider-name {
+  font-size: 14px;
+  color: #9ca3af !important;
+  margin-bottom: 4px;
+  margin-top: 0;
+}
+
+.demo-provider-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.demo-rating-star {
+  width: 16px;
+  height: 16px;
+  color: #fbbf24 !important;
+  fill: currentColor;
+}
+
+.demo-rating-text {
+  font-size: 14px;
+  color: #d1d5db !important;
+}
+
+.demo-provider-right {
+  text-align: right;
+}
+
+.demo-price-badge {
+  background-color: #10b981 !important;
+  color: #ffffff !important;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.demo-availability {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #9ca3af !important;
+}
+
+.demo-clock-icon {
+  width: 12px;
+  height: 12px;
+  color: #9ca3af !important;
+}
+
+/* Bottom navigation styling to match demo exactly */
+.demo-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(31, 31, 31, 0.95) !important;
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 0;
+  z-index: 50;
+}
+
+.demo-bottom-nav-content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.demo-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 12px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+}
+
+.demo-nav-item.active {
+  color: #a78bfa !important;
+}
+
+.demo-nav-item.active .demo-nav-icon {
+  background-color: #8b5cf6 !important;
+  color: #ffffff !important;
+}
+
+.demo-nav-item:not(.active) {
+  color: #9ca3af !important;
+}
+
+.demo-nav-item:not(.active):hover {
+  color: #d1d5db !important;
+}
+
+.demo-nav-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+  transition: all 0.2s ease;
+}
+
+.demo-nav-label {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Main content padding for bottom nav */
+.demo-main-content {
+  padding-bottom: 80px;
+}
+
+/* Additional styling for other pages */
+.demo-card {
+  background-color: #1f2937 !important;
+  border: 1px solid #374151 !important;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.demo-button {
+  background-color: #8b5cf6 !important;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.demo-button:hover {
+  background-color: #7c3aed !important;
+}
+
+.demo-button-outline {
+  background-color: transparent !important;
+  color: #9ca3af !important;
+  border: 1px solid #4b5563 !important;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.demo-button-outline:hover {
+  border-color: #6b7280 !important;
+  color: #d1d5db !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f1f1f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a4a4a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5a5a5a;
+}
+
+/* Responsive design */
+@media (min-width: 768px) {
+  .demo-main-content {
+    padding-bottom: 80px;
+  }
+}
+
+/* Override any Tailwind classes that might interfere */
+.bg-white {
+  background-color: #0f0f0f !important;
+}
+
+.text-black {
+  color: #ffffff !important;
+}
+
+.text-gray-900 {
+  color: #ffffff !important;
+}
+
+.text-gray-800 {
+  color: #ffffff !important;
+}
+
+.text-gray-700 {
+  color: #9ca3af !important;
+}
+
+.text-gray-600 {
+  color: #9ca3af !important;
+}
+
+.text-gray-500 {
+  color: #9ca3af !important;
+}
+
+.text-gray-400 {
+  color: #9ca3af !important;
+}
+
+.text-gray-300 {
+  color: #d1d5db !important;
+}
+
+.text-gray-200 {
+  color: #e5e7eb !important;
+}
+
+.text-gray-100 {
+  color: #f3f4f6 !important;
+}
+
+.bg-gray-50 {
+  background-color: #1f2937 !important;
+}
+
+.bg-gray-100 {
+  background-color: #1f2937 !important;
+}
+
+.bg-gray-200 {
+  background-color: #374151 !important;
+}
+
+.bg-gray-300 {
+  background-color: #4b5563 !important;
+}
+
+.bg-gray-400 {
+  background-color: #6b7280 !important;
+}
+
+.bg-gray-500 {
+  background-color: #6b7280 !important;
+}
+
+.bg-gray-600 {
+  background-color: #4b5563 !important;
+}
+
+.bg-gray-700 {
+  background-color: #374151 !important;
+}
+
+.bg-gray-800 {
+  background-color: #1f2937 !important;
+}
+
+.bg-gray-900 {
+  background-color: #111827 !important;
+}
+
+/* Modal overlay styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.modal-content {
+  background-color: #1f2937 !important;
+  border: 1px solid #374151 !important;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 16px;
+  max-width: 400px;
+  width: 100%;
 }

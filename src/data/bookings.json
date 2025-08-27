@@ -1,0 +1,40 @@
+{
+  "bookings": [
+    {
+      "id": "booking-1",
+      "providerId": "provider-1",
+      "userId": "user-1",
+      "serviceId": "service-1",
+      "date": "2024-03-19",
+      "time": "14:00",
+      "duration": 60,
+      "status": "confirmed",
+      "totalPrice": 45,
+      "createdAt": "2024-03-15T10:45:00Z"
+    },
+    {
+      "id": "booking-2",
+      "providerId": "provider-2",
+      "userId": "user-2",
+      "serviceId": "service-3",
+      "date": "2024-03-20",
+      "time": "19:00",
+      "duration": 60,
+      "status": "pending",
+      "totalPrice": 40,
+      "createdAt": "2024-03-14T15:30:00Z"
+    },
+    {
+      "id": "booking-3",
+      "providerId": "provider-3",
+      "userId": "user-3",
+      "serviceId": "service-5",
+      "date": "2024-03-18",
+      "time": "15:00",
+      "duration": 45,
+      "status": "completed",
+      "totalPrice": 35,
+      "createdAt": "2024-03-10T12:00:00Z"
+    }
+  ]
+}

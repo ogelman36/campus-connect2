@@ -1,0 +1,60 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Mathematics",
+      "icon": "Calculator",
+      "description": "Tutoring in all levels of mathematics",
+      "serviceCount": 15
+    },
+    {
+      "id": "cat-2",
+      "name": "Computer Science",
+      "icon": "Code",
+      "description": "Programming, algorithms, and software development",
+      "serviceCount": 23
+    },
+    {
+      "id": "cat-3",
+      "name": "Writing",
+      "icon": "PenTool",
+      "description": "Essay writing, editing, and creative writing",
+      "serviceCount": 12
+    },
+    {
+      "id": "cat-4",
+      "name": "Science",
+      "icon": "FlaskConical",
+      "description": "Physics, chemistry, biology, and lab work",
+      "serviceCount": 18
+    },
+    {
+      "id": "cat-5",
+      "name": "Languages",
+      "icon": "Languages",
+      "description": "Foreign language tutoring and conversation practice",
+      "serviceCount": 9
+    },
+    {
+      "id": "cat-6",
+      "name": "Business",
+      "icon": "Briefcase",
+      "description": "Economics, finance, and business courses",
+      "serviceCount": 11
+    },
+    {
+      "id": "cat-7",
+      "name": "Arts & Design",
+      "icon": "Palette",
+      "description": "Graphic design, drawing, and creative arts",
+      "serviceCount": 7
+    },
+    {
+      "id": "cat-8",
+      "name": "Test Prep",
+      "icon": "BookOpen",
+      "description": "SAT, GRE, GMAT, and other standardized tests",
+      "serviceCount": 14
+    }
+  ]
+}
